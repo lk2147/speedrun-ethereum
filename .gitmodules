@@ -1,0 +1,18 @@
+[submodule "challenge-crowdfunding"]
+	path = challenge-crowdfunding
+	url = https://github.com/lk2147/challenge-crowdfunding.git
+[submodule "challenge-dex"]
+	path = challenge-dex
+	url = https://github.com/lk2147/challenge-dex.git
+[submodule "challenge-dice-game"]
+	path = challenge-dice-game
+	url = https://github.com/lk2147/challenge-dice-game.git
+[submodule "challenge-oracles"]
+	path = challenge-oracles
+	url = https://github.com/lk2147/challenge-oracles.git
+[submodule "challenge-token-vendor"]
+	path = challenge-token-vendor
+	url = https://github.com/lk2147/challenge-token-vendor.git
+[submodule "challenge-tokenization"]
+	path = challenge-tokenization
+	url = https://github.com/lk2147/challenge-tokenization.git
